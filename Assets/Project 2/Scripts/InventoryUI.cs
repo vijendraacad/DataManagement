@@ -1,6 +1,6 @@
-
 using UnityEngine;
 using System.Collections.Generic;
+using UnityEngine.UI;
 
 public class InventoryUI : MonoBehaviour
 {
@@ -8,18 +8,15 @@ public class InventoryUI : MonoBehaviour
 
     public Transform slotsParent;
 
-    public InventorySlotUI slotPrefab;
-
-    public InventoryManager inventoryManager;
+    public InventorySlot slotPrefab;
 
     public int slotCount = 16;
 
-    private List<InventorySlotUI> slots = new List<InventorySlotUI>();
+    private List<InventorySlot> slots = new List<InventorySlot>();
 
     void Start()
     {
         CreateSlots();
-
         RefreshUI();
     }
 
@@ -27,7 +24,7 @@ public class InventoryUI : MonoBehaviour
     {
         for (int i = 0; i < slotCount; i++)
         {
-            InventorySlotUI slot = Instantiate(slotPrefab, slotsParent);
+            InventorySlot slot = Instantiate(slotPrefab, slotsParent);
             slots.Add(slot);
         }
     }
@@ -36,19 +33,16 @@ public class InventoryUI : MonoBehaviour
     {
         for (int i = 0; i < slots.Count; i++)
         {
-            if (i < inventoryManager.items.Count)
+            InventoryItem item = InventoryManager.Instance.items[i];
+
+            if (item != null)
             {
-                slots[i].SetItem(inventoryManager.items[i]);
+                slots[i].SetItem(item);
             }
             else
             {
                 slots[i].SetEmpty();
             }
         }
-    }
-
-    public void ToggleInventory()
-    {
-        inventoryPanel.SetActive(!inventoryPanel.activeSelf);
     }
 }
