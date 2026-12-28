@@ -1,0 +1,55 @@
+
+# Unity Generated Folders
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# Memory Captures
+[Mm]emoryCaptures/
+
+# Asset Store Tools
+[Aa]ssets/AssetStoreTools*
+
+# IDE Generated Files
+.vs/
+.idea/
+.gradle/
+
+# Visual Studio
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svclog
+
+# JetBrains Rider
+*.sln.iml
+
+# VS Code
+.vscode/
+
+# Build Files
+*.apk
+*.aab
+*.app
+*.exe
+
+# Crash Reports
+sysinfo.txt
+
+# OS Generated Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+*.tmp
+*.bak
+*.old
