@@ -1,0 +1,9 @@
+{
+    "playerName": "Rahul",
+    "level": 10,
+    "health": 80,
+    "gold": 500,
+    "positionX": 1.0,
+    "positionY": 0.5,
+    "positionZ": 0.0
+}
